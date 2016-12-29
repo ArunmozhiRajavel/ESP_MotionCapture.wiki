@@ -3,8 +3,7 @@ This is basically a modified version of [MPU Teapot for Arduino](https://github.
 
 Processing is mainly used for visualizing data and rendering it in 2D/3D models.It is similar to Arduino with a setup() and draw() (similar to loop() in Arduino)  
 
-Libraries to be downloaded  
+Download the libraries from [Processing libraries](https://github.com/ArunmozhiRajavel/ESP_MotionCapture/tree/master/Processing) and paste in  
+> ..\processing-3.2.3\modes\java\libraries  
 
-1.[toxiclibs](https://bitbucket.org/postspectacular/toxiclibs/downloads/)  
-2.
 ##Initial Setup
