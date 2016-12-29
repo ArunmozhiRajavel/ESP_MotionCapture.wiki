@@ -18,7 +18,7 @@ The update functions returns status code of the update.On successful update we p
 So every time a new firmware update is available it'll be decided by the data published in "firmwareupdate" topic else no update happens and it moves to the main user program part  
 
 ##Sensor data to CloudMQTT   
-Sensor data is received in form of Quaternion output. CloudMQTT library accepts only string values to be published.So each of the 4 values in the quaternion object is converted and appended to the string and this string is published everytime to "sensorData" topic.
+Sensor data is received in form of Quaternion output. CloudMQTT library accepts only string values to be published.So each of the 4 values in the quaternion object is converted and appended to a string and published everytime to "sensorData" topic.
   
 Look into [Using i2cdevlib for MPU6050](https://www.i2cdevlib.com/devices/mpu6050#source) for internal workings of the DMP and i2cdevlib library
 
