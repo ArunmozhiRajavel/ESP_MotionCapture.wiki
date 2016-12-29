@@ -4,9 +4,11 @@
 
 1) ESP8266 NodeMCU Devkit v1.0  
 2) MPU6050 sensor (GY521 board)  
-3) Jumper wires  
-4) Breadboard  
-5) Portable power bank  
+3) Arduino IDE with ESP board manager ([ESP8266 for Arduino IDE](https://github.com/esp8266/Arduino))
+4) i2cdevlib library for arduino ([Installing i2cdevlib library](https://www.i2cdevlib.com/usage))
+5) Jumper wires  
+6) Breadboard  
+7) Portable power bank  
   
 
 ##Block Diagram:
