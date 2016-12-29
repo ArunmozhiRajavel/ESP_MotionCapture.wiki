@@ -3,7 +3,11 @@ This is basically a modified version of [MPU Teapot for Arduino](https://github.
 
 Processing is mainly used for visualizing data and rendering it in 2D/3D models.It is similar to Arduino with a setup() and draw() (similar to loop() in Arduino)  
 
-Download the libraries from [Processing libraries](https://github.com/ArunmozhiRajavel/ESP_MotionCapture/tree/master/Processing) and paste in  
+Download the libraries available at [Processing libraries](https://github.com/ArunmozhiRajavel/ESP_MotionCapture/tree/master/Processing) and paste in  
 > ..\processing-3.2.3\modes\java\libraries  
 
 ##Initial Setup
+MqttClient object is created and connected to your CloudMQTT account using your credentials.And a callback function is setup which receives sensor data in string format.It is parsed to get the quaternion values and sets the quaternion object
+
+##Draw
+The virtual object is in the form of a toy plane made of various shapes forming the front,body,wing and tail.The orientation will be set based on the angles calculated from the quaternion object
