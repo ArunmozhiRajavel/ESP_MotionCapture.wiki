@@ -17,6 +17,8 @@ The update functions returns status code of the update.On successful update we p
 
 So every time a new firmware update is available it'll be decided by the data published in "firmwareupdate" topic else no update happens and it moves to the main user program part  
 
+This code should not be modified other than modifying the firmware hosted url.All user code and modifications should be done inside program() function
+
 ##Sensor data to CloudMQTT   
 Sensor data is received in form of Quaternion output. CloudMQTT library accepts only string values to be published.So each of the 4 values in the quaternion object is converted and appended to a string and published everytime to "sensorData" topic.
   
